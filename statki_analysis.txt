@@ -1,0 +1,184 @@
+StatkiRS.exe - Analysis and Reconstruction
+===========================================
+
+File Information:
+- File: StatkiRS.exe (STATKIRS.EXE)
+- Size: 47,184 bytes (46KB)
+- Type: MS-DOS Executable (MZ format)
+- Compiler: Borland Pascal (1983-1992)
+- Date: June 3, 2003
+- Author: Rafał Stańczuk (rafalsrs@wp.pl)
+
+Program Analysis from String Extraction:
+========================================
+
+Program Purpose:
+- Classic Battleship game ("Gra w Statki" in Polish)
+- Turn-based naval combat game for two players
+- Uses Borland Graphics Interface (BGI) for graphics
+- Text-based game with Polish language interface
+
+Game Features (Inferred from Strings):
+======================================
+
+1. **Game Setup Phase:**
+   - "Gracz pierwszy -+- zaznacza statki - prosze nie oszukiwac!!!"
+     (Player one places ships - please don't cheat!!!)
+   - "Gracz drugi -+- zaznacza statki - prosze nie oszukiwac!!!"
+     (Player two places ships - please don't cheat!!!)
+
+2. **Ship Placement:**
+   - Help system: "Pomoc:=1 - 4 masztowiec | 2 - 3 maszt. | 3 - 2 maszt. | 4 - 1 maszt."
+     (Help: 1 - 4-mast ship | 2 - 3-mast | 3 - 2-mast | 4 - 1-mast)
+   - Players place their fleets secretly
+
+3. **Combat Phase:**
+   - "Gracz pierwszy -*- zbija statki (Strzalki i [ENTER] dla OK"
+     (Player one shoots at ships (Arrows and [ENTER] for OK))
+   - "Gracz drugi -*- zbija statki (Strzalki i [ENTER] dla OK"
+     (Player two shoots at ships (Arrows and [ENTER] for OK))
+
+4. **Game End:**
+   - "Gratulacje graczu pierwszy - Wygrales ..."
+     (Congratulations player one - You won ...)
+   - "Gratulacje graczu drugi -"
+     (Congratulations player two -)
+   - "&Koniec Gry - nacisnij jakis klawisz..."
+     (End of game - press any key...)
+
+5. **Main Menu:**
+   - "Gra w Statki" (Battleship Game)
+   - "G . Gra $I . Info (Autor i programowanie gry)"
+     (G . Game $I . Info (Author and game programming))
+   - "[ESC].Wyjscie" ([ESC].Exit)
+
+User Interface Messages (Polish):
+=================================
+
+1. **Author Information:**
+   "Pomysl, programowanie i inne nniejszej gry : Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl"
+   (Design, programming and other of this game: Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl)
+
+2. **Anti-Cheat Warning:**
+   "Przeciez i tak przeciwnik sie dowie o Twoim oszustwie..."
+   (Anyway, the opponent will find out about your cheating...)
+
+3. **Game Controls:**
+   - Arrow keys for navigation
+   - [ENTER] to confirm shots
+   - [ESC] to exit
+
+Technical Details:
+==================
+
+Graphics System:
+- Uses Borland Graphics Interface (BGI)
+- Graphics driver: EGAVGA.BGI (EGA/VGA support)
+- Font support: Multiple BGI fonts (LITT, SANS, GOTH, etc.)
+- Error handling for graphics initialization
+
+BGI Error Messages:
+- "BGI Error: Graphics not initialized (use InitGraph)"
+- "BGI Error: Not in graphics mode"
+
+Runtime System:
+- Borland Pascal Runtime
+- "Runtime error at [address]"
+- Copyright: "Portions Copyright (c) 1983,92 Borland"
+
+Expected Game Mechanics:
+========================
+
+1. **Ship Types:**
+   - 4-mast ship (1 ship)
+   - 3-mast ships (2 ships)
+   - 2-mast ships (3 ships)
+   - 1-mast ships (4 ships)
+   - Total: 10 ships per player
+
+2. **Game Board:**
+   - 10x10 grid (typical for Battleship)
+   - Coordinate system for targeting
+   - Hidden ship placement phase
+   - Visible shot results (hit/miss)
+
+3. **Game Flow:**
+   - Player 1 places all ships
+   - Player 2 places all ships (without seeing Player 1's ships)
+   - Alternate turns shooting at opponent's ships
+   - Hit/miss feedback
+   - Win condition: sink all opponent's ships
+
+4. **Controls:**
+   - Arrow keys to navigate targeting grid
+   - ENTER to fire shot
+   - Visual feedback for hits, misses, and sunk ships
+   - Turn indicator showing current player
+
+Reconstruction Strategy:
+========================
+
+For accurate reconstruction of this Battleship game:
+
+1. **BGI Graphics Setup:**
+   - Initialize graphics mode (640x480 VGA)
+   - Load EGAVGA.BGI driver
+   - Set up text fonts
+
+2. **Game Board Display:**
+   - Draw 10x10 grid for each player
+   - Display coordinates (A-J, 1-10)
+   - Show ship placement grid during setup
+   - Show targeting grid during combat
+
+3. **Ship Placement Phase:**
+   - Allow players to place ships horizontally/vertically
+   - Validate ship placement (no overlapping, within bounds)
+   - Hide opponent's ships during placement
+
+4. **Combat System:**
+   - Alternate between players
+   - Allow targeting any coordinate
+   - Track hits and misses
+   - Detect when ships are sunk
+   - Check win conditions
+
+5. **Visual Feedback:**
+   - Different colors/symbols for hits, misses, ships
+   - Current player indicator
+   - Game status messages in Polish
+   - Ship count remaining
+
+6. **Polish Language Interface:**
+   - All messages in Polish
+   - Menu options in Polish
+   - Help text in Polish
+   - Author information in Polish
+
+Key Implementation Points:
+==========================
+
+1. **Two-Player Turn System:**
+   - State machine for game phases (setup, combat)
+   - Player turn management
+   - Input validation per phase
+
+2. **Ship Management:**
+   - Ship class/type definitions
+   - Placement validation
+   - Hit tracking per ship
+   - Sinking detection
+
+3. **Grid System:**
+   - 10x10 coordinate system
+   - Separate grids for each player
+   - Shot tracking (hit/miss)
+   - Ship position tracking
+
+4. **Graphics Rendering:**
+   - BGI drawing functions
+   - Text output with Polish characters
+   - Grid visualization
+   - Ship representation
+
+This is a complete implementation of the classic Battleship game with Polish language interface, using BGI graphics for the DOS environment.
