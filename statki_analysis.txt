@@ -7,7 +7,7 @@ File Information:
 - Type: MS-DOS Executable (MZ format)
 - Compiler: Borland Pascal (1983-1992)
 - Date: June 3, 2003
-- Author: Rafał Stańczuk (rafalsrs@wp.pl)
+- Author: Rafał Stańczuk (stanczuk.rafal@gmail.com - old contact rafalsrs@wp.pl)
 
 Program Analysis from String Extraction:
 ========================================
@@ -56,8 +56,8 @@ User Interface Messages (Polish):
 =================================
 
 1. **Author Information:**
-   "Pomysl, programowanie i inne nniejszej gry : Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl"
-   (Design, programming and other of this game: Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl)
+   "Pomysl, programowanie i inne nniejszej gry : Rafal Stanczuk stanczuk.rafal@gmail.com https://github.com/rafalstanczuk"
+   (Design, programming and other of this game: Rafal Stanczuk stanczuk.rafal@gmail.com https://github.com/rafalstanczuk)
 
 2. **Anti-Cheat Warning:**
    "Przeciez i tak przeciwnik sie dowie o Twoim oszustwie..."

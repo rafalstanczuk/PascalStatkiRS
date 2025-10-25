@@ -34,7 +34,7 @@ StatkiRS is a **classic Battleship naval combat game** originally written in Bor
 
 ## Original Program Information
 
-- **Original Author:** Rafał Stańczuk (rafalsrs@wp.pl)
+- **Original Author:** Rafał Stańczuk (stanczuk.rafal@gmail.com - old contact rafalsrs@wp.pl)
 - **Original Date:** June 3, 2003, 22:59:42
 - **Original Compiler:** Borland Pascal 7.0
 - **Original Size:** 47,184 bytes (46KB)
@@ -490,7 +490,7 @@ StatkiRS provides a full implementation of the classic Battleship game with real
 │ Gra w Statki                                                    [640x480] │
 ├─────────────────────────────────────────────────────────────────────────┤
 │ Programowanie : Rafal Stanczuk                                          │
-│ rafalsrs@wp.pl www.rafalsrs.prv.pl                                     │
+│ stanczuk.rafal@gmail.com https://github.com/rafalstanczuk              │
 │                                                                         │
 │                    ┌─ Ship Placement Grid ─┐                           │
 │ Gracz pierwszy -+- zaznacza statki         │                          │
@@ -602,8 +602,8 @@ This program represents continued development in my programming journey:
 ## Author Information
 
 **Original Author:** Rafał Stańczuk
-- Email: rafalsrs@wp.pl
-- Website: www.rafalsrs.prv.pl
+- Email: stanczuk.rafal@gmail.com (old contact rafalsrs@wp.pl)
+- Website: https://github.com/rafalstanczuk
 - Date: June 3, 2003, 22:59:42
 
 **Reconstruction:** Based on disassembly analysis of the original executable, preserving the original game functionality while adapting for modern Pascal compilers.

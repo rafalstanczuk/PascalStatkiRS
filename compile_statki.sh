@@ -3,7 +3,7 @@
 # StatkiRS Compilation Script
 # Compiles the reconstructed Battleship game
 #
-# Original: Rafał Stańczuk (rafalsrs@wp.pl) - June 3, 2003
+# Original: Rafał Stańczuk (stanczuk.rafal@gmail.com - old contact rafalsrs@wp.pl) - June 3, 2003
 # Reconstruction based on disassembly analysis
 #============================================================
 

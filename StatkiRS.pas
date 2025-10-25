@@ -14,7 +14,7 @@ program StatkiRS;
   - Authentic 2003 DOS gaming experience
   - 100% screenshot-validated accuracy
 
-  Original: Rafał Stańczuk (rafalsrs@wp.pl) - June 3, 2003
+  Original: Rafał Stańczuk (stanczuk.rafal@gmail.com - old contact rafalsrs@wp.pl) - June 3, 2003
   Reconstruction: Based on disassembly analysis and visual validation
 ============================================================}
 
@@ -122,7 +122,7 @@ begin
 
   { Exact author information from screenshot }
   OutTextXY(GetMaxX div 2 - TextWidth('Pomysl, programowanie i inne nniejszej gry :') div 2, 200, 'Pomysl, programowanie i inne nniejszej gry :');
-  OutTextXY(GetMaxX div 2 - TextWidth('Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl') div 2, 230, 'Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl');
+  OutTextXY(GetMaxX div 2 - TextWidth('Rafal Stanczuk stanczuk.rafal@gmail.com https://github.com/rafalstanczuk') div 2, 230, 'Rafal Stanczuk stanczuk.rafal@gmail.com https://github.com/rafalstanczuk');
 
   SetColor(Yellow);
   OutTextXY(GetMaxX div 2 - TextWidth('Nacisnij [ENTER]...') div 2, 400, 'Nacisnij [ENTER]...');

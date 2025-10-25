@@ -51,7 +51,7 @@ Polish Game Interface Strings:
    - "[ESC].Wyjscie" ([ESC].Exit)
 
 7. **Author Information:**
-   - "Pomysl, programowanie i inne nniejszej gry : Rafal Stanczuk rafalsrs@wp.pl www.rafalsrs.prv.pl"
+   - "Pomysl, programowanie i inne nniejszej gry : Rafal Stanczuk stanczuk.rafal@gmail.com https://github.com/rafalstanczuk"
 
 BGI Graphics System Integration:
 =================================
